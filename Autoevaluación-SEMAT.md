@@ -12,7 +12,7 @@ En la siguiente sección se mostrará el estado evaluado para cada Alpha en nues
 
 ![](https://github.com/Panconmanjar1314/GRUPO09-2025-PROYINF/blob/main/images/workpng.png)
 
-### Equipo: Formed
+### Way of working: Principle established
 
 ![](https://github.com/Panconmanjar1314/GRUPO09-2025-PROYINF/blob/main/images/way.png)
 
