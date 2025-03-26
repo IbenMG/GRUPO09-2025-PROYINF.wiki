@@ -21,11 +21,11 @@ En la siguiente sección se mostrará el estado evaluado para cada Alpha en nues
 
 ![](https://github.com/Panconmanjar1314/GRUPO09-2025-PROYINF/blob/main/images/sw.png)
 
-### Requerimientos: Coherents
+### Requerimientos: Coherent
 
 ![](https://github.com/Panconmanjar1314/GRUPO09-2025-PROYINF/blob/main/images/reque.png)
 
-### Equipo: Formed
+### Stakeholders: Represent
 
 ![](https://github.com/Panconmanjar1314/GRUPO09-2025-PROYINF/blob/main/images/stake.png)
 
