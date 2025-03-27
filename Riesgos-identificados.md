@@ -25,11 +25,18 @@ En esta sección, exploraremos los riesgos identificados durante el desarrollo d
 
 6. **Riesgo: Problemas de Comunicación en el Equipo de Desarrollo**
    - **Objetivo afectado**: Coordinación efectiva para cumplir con los objetivos y criterios de éxito.
-   - **Impacto**: Medio
+   - **Impacto**: Alto
    - **Probabilidad de ocurrencia**: Media
    - **Medidas de mitigación**: Establecer reuniones regulares de seguimiento, definir roles y responsabilidades claras, utilizar herramientas de colaboración.
    - **Estado del riesgo**: No activo.
 
+7. **Riesgo: Calidad de los datos de entrada para la automatización de boletines**
+   - **Objetivo afectado**: Automatización efectiva del proceso de generación de boletines e informes.
+   - **Impacto**: Alto
+   - **Probabilidad de ocurrencia**: Media
+   - **Medidas de mitigación**: Validación y filtrado de datos antes de su procesamiento, mecanismos de control de calidad.
+   - **Estado del riesgo**: No activo.
+  
 
 ## Orden de Riesgos por Impacto X Ocurrencia
 1. Mala experiencia de usuario (UX).
