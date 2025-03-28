@@ -9,28 +9,22 @@ En esta sección, exploraremos los riesgos identificados durante el desarrollo d
    - **Medidas de mitigación**: Iterar sobre el diseño basándose en el feedback de nuestro tutor y al profesor.
    - **Estado del riesgo**: Activo y no mitigado.
 
-3. **Riesgo: Baja Escalabilidad del Sistema**
+2. **Riesgo: Baja Escalabilidad del Sistema**
    - **Objetivo afectado**: Estabilidad y rendimiento óptimo del sistema.
    - **Impacto**: Alto
    - **Probabilidad de ocurrencia**: Media
    - **Medidas de mitigación**: Diseñar la arquitectura del sistema para ser escalable con las herramientas vistas en el ramo.
    - **Estado del riesgo**: Activo y no mitigado.
 
-4. **Riesgo: Retrasos en las entregas de los Hitos**
-   - **Objetivo afectado**: Cumplimiento del cronograma del proyecto.
-   - **Impacto**: Alto
-   - **Probabilidad de ocurrencia**: Media
-   - **Medidas de mitigación**: Implementar un plan de gestión de proyectos con hitos claros, revisiones regulares del progreso, manejo efectivo de dependencias.
-   - **Estado del riesgo**: No activo.
 
-6. **Riesgo: Problemas de Comunicación en el Equipo de Desarrollo**
+3. **Riesgo: Problemas de Comunicación en el Equipo de Desarrollo**
    - **Objetivo afectado**: Coordinación efectiva para cumplir con los objetivos y criterios de éxito.
    - **Impacto**: Alto
    - **Probabilidad de ocurrencia**: Media
    - **Medidas de mitigación**: Establecer reuniones regulares de seguimiento, definir roles y responsabilidades claras, utilizar herramientas de colaboración.
    - **Estado del riesgo**: No activo.
 
-7. **Riesgo: Calidad de los datos de entrada para la automatización de boletines**
+4. **Riesgo: Calidad de los datos de entrada para la automatización de boletines**
    - **Objetivo afectado**: Automatización efectiva del proceso de generación de boletines e informes.
    - **Impacto**: Alto
    - **Probabilidad de ocurrencia**: Media
@@ -40,6 +34,6 @@ En esta sección, exploraremos los riesgos identificados durante el desarrollo d
 
 ## Orden de Riesgos por Impacto X Ocurrencia
 1. Mala experiencia de usuario (UX).
-2. Baja escalabilidad del sistema.
-3. Retrasos en las entregas de los Hitos.
+2. Calidad de los datos de entrada para la automatización de boletines.
+3. Baja escalabilidad del sistema.
 4. Problemas de Comunicación en el Equipo de Desarrollo
