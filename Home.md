@@ -11,3 +11,5 @@
 - [Modelo de Dominio Actualizado](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Modelo-de-Dominio-Actualizado)
 
 - [Actualización Objetivos](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Actualización-Objetivos)
+
+- [Historias de usuario](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Historias-de-usuario)
