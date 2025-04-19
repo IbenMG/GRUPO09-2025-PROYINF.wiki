@@ -3,3 +3,11 @@
 - [Autoevaluación SEMAT](https://github.com/Panconmanjar1314/GRUPO09-2025-PROYINF/wiki/Autoevaluación-SEMAT)
 
 - [Riesgos identificados](https://github.com/Panconmanjar1314/GRUPO09-2025-PROYINF/wiki/Riesgos-identificados)
+
+- [Criterios de éxito](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Criterios-de-éxito)
+
+- [Iteración HU](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Iteración-HU)
+
+- [Modelo de Dominio Actualizado](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Modelo-de-Dominio-Actualizado)
+
+- [Actualización Objetivos](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Actualización-Objetivos)
