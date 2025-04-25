@@ -13,3 +13,5 @@
 - [Actualización Objetivos](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Actualización-Objetivos)
 
 - [Historias de usuario](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Historias-de-usuario)
+
+- [Proceso descrito por el cliente](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Proceso-descrito-por-el-cliente)
