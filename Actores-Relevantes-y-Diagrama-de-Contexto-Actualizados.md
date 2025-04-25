@@ -49,3 +49,6 @@
 - **Redes Sociales**  
   *Canales de difusión de los boletines generados (Twitter, Facebook, LinkedIn), permitiendo llegar a un público más amplio.*  
   ![NUEVO](https://img.shields.io/badge/-NUEVO-brightgreen) *(Nuevo canal incorporado para facilitar la publicación y distribución masiva de contenidos.)*
+
+**Diagrama de Contexto**
+![imagen](https://github.com/user-attachments/assets/7c140452-15ff-4185-8f0d-8aa0e0a46174)
