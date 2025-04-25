@@ -1,4 +1,4 @@
-## 🎯 Objetivos del Proyecto – Semestre Actual
+##  Objetivos del Proyecto – Semestre Actual
 
 | # | Objetivo |
 |---|----------|
@@ -8,7 +8,7 @@
 | 4 | Automatizar la publicación y distribución de boletines en distintos canales (web, PDF, correo, redes sociales). |
 | 5 | Garantizar la usabilidad, accesibilidad (WCAG) y seguridad del sistema en un entorno productivo. |
 
-## ✅ Criterios de Éxito
+## Criterios de Éxito
 
 | # | Criterio de Éxito |
 |---|--------------------|
