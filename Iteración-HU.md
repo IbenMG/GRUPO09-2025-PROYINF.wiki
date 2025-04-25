@@ -1,7 +1,6 @@
 # Iteración HU02 - Clasificación Automática de Información
 
 **Estado**: 🟡 En progreso  
-**Branch**: `feature/hu02-clasificacion-automatica`  
 **Total horas estimadas**: 9 horas  
 
 ## 📋 Tareas Técnicas
