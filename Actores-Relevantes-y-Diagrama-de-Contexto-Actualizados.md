@@ -51,4 +51,4 @@
   ![NUEVO](https://img.shields.io/badge/-NUEVO-brightgreen) *(Nuevo canal incorporado para facilitar la publicación y distribución masiva de contenidos.)*
 
 **Diagrama de Contexto**
-![imagen](https://github.com/user-attachments/assets/7c140452-15ff-4185-8f0d-8aa0e0a46174)
+![imagen](https://github.com/user-attachments/assets/e02c6a5f-e96f-4967-9cb3-a74266b01dec)
