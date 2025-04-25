@@ -13,3 +13,4 @@
 | 3  | Integrar en flujo de procesamiento | Asegurar clasificación automática al ingresar datos. | 2 horas | ❌ |
 | 4  | Interfaz de gestión de categorías | Vista para administradores (CRUD de categorías). Actualizar clasificador en tiempo real. | 2 horas | ❌ |
 | 5  | Pruebas y validación | Test con diversos textos. Validar nuevas categorías. | 1 hora | ❌
+
