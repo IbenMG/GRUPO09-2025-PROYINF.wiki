@@ -11,7 +11,7 @@
   ![MODIFICADO](https://img.shields.io/badge/-MODIFICADO-yellow) *(Se actualizó su participación para incluir nuevas funciones técnicas asociadas a conectores y clasificación automática de datos.)*
 
 - **Científico de Datos**  
-  *Responsable del preprocesamiento, validación y análisis inicial de la información científica recopilada.*  
+  *Responsable de la validación y análisis inicial de la información científica recopilada.*  
   ![NUEVO](https://img.shields.io/badge/-NUEVO-brightgreen) *(Nuevo actor requerido debido a la necesidad de validar e interpretar datos provenientes de múltiples fuentes científicas.)*
 
 - **Ejecutivos de Innovación de la Unidad de Programas y Proyectos (UPP)**  
@@ -33,7 +33,7 @@
 
 - **Usuarios de la Información generada en la Plataforma y en el Proceso de Vigilancia**  
   *Agricultores, investigadores, extensionistas agrícolas y otros interesados que consultan boletines, estudios y panoramas generados.*  
-  ![MODIFICADO](https://img.shields.io/badge/-MODIFICADO-yellow) *(Se redefine su perfil considerando su interacción directa con el sistema web y el nuevo formato de boletines.)*
+  ![MODIFICADO](https://img.shields.io/badge/-MODIFICADO-yellow) *(Se redefine su perfil considerando su interacción con el sistema web y el nuevo formato de boletines.)*
 
 - **Profesionales de los Servicios del Minagri**  
   *Funcionarios y técnicos de FIA, INIA, CIREN, CONAF, ODEPA, INFOR, SAG, INDAP, CORFO, Ministerio de Ciencias, universidades y empresas consultoras.*  
