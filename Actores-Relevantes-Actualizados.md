@@ -1,7 +1,7 @@
-### **👥 ACTORES RELEVANTES (Actualizado Hito 2)**   
+### **ACTORES RELEVANTES (Actualizado Hito 2)**   
 
-#### **🔹 Internos**  
-- **Administrador de Plataforma**  
+#### **Internos**  
+- **Administrador**  
   - *Rol ampliado*: Gestiona APIs científicas y seguridad.  
   - ![modified](https://img.shields.io/badge/-MODIFICADO-yellow)  
 
