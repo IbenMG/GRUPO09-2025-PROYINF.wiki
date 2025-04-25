@@ -23,7 +23,3 @@
   - ![modified](https://img.shields.io/badge/-MODIFICADO-yellow)  
 
 ---
-
-📌 **Notas**:  
-- Cambios justificados por los nuevos requerimientos de integración y publicación.  
-- Detalles completos en [Wiki - Actores](wiki/actores.md).  
