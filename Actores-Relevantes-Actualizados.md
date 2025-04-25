@@ -1,5 +1,4 @@
-### **👥 ACTORES RELEVANTES (Actualizado Hito 2)**  
-*(Última actualización: 25/04/2024)*  
+### **👥 ACTORES RELEVANTES (Actualizado Hito 2)**   
 
 #### **🔹 Internos**  
 - **Administrador de Plataforma**  
