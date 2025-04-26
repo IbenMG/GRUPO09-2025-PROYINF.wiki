@@ -10,10 +10,6 @@
   *Encargados de conectar el sistema con fuentes externas, realizar clasificación automática de datos y garantizar su funcionamiento técnico.*  
   ![MODIFICADO](https://img.shields.io/badge/-MODIFICADO-yellow) *(Se actualizó su participación para incluir nuevas funciones técnicas asociadas a conectores y clasificación automática de datos.)*
 
-- **Científico de Datos**  
-  *Responsable de la validación y análisis inicial de la información científica recopilada.*  
-  ![NUEVO](https://img.shields.io/badge/-NUEVO-brightgreen) *(Nuevo actor requerido debido a la necesidad de validar e interpretar datos provenientes de múltiples fuentes científicas.)*
-
 - **Ejecutivos de Innovación de la Unidad de Programas y Proyectos (UPP)**  
   *Agrónomos forestales, oceanógrafos y profesionales del área ambiental que definen criterios de relevancia para la información científica.*
 
@@ -46,9 +42,6 @@
   *Fuentes automáticas de información como FAO, revistas científicas, WeatherAPI e INIA, que alimentan el sistema con datos especializados.*  
   ![NUEVO](https://img.shields.io/badge/-NUEVO-brightgreen) *(Se agregan como nuevas fuentes de datos integradas al sistema para la recopilación automática de información relevante.)*
 
-- **Redes Sociales**  
-  *Canales de difusión de los boletines generados (Twitter, Facebook, LinkedIn), permitiendo llegar a un público más amplio.*  
-  ![NUEVO](https://img.shields.io/badge/-NUEVO-brightgreen) *(Nuevo canal incorporado para facilitar la publicación y distribución masiva de contenidos.)*
 
 **Diagrama de Contexto**
 ![imagen](https://github.com/user-attachments/assets/cf9830ae-a3f3-4c22-b13e-252dd61a4b72)
