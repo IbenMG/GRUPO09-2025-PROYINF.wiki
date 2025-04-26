@@ -13,6 +13,18 @@
 | 4  | Interfaz de gestión de categorías | Vista para administradores (CRUD de categorías). Actualizar clasificador en tiempo real. | 2 horas | ❌ |
 | 5  | Pruebas y validación | Test con diversos textos. Validar nuevas categorías. | 1 hora | ❌
 
+## ⭐ Justificación de Prioridad
+
+La **HU02** fue priorizada porque constituye el **núcleo funcional del sistema de vigilancia científica agrícola**. Su implementación permite:
+
+- Automatizar la organización temática de documentos, habilitando funcionalidades críticas como la generación de boletines personalizados.
+- Reducir la carga de trabajo manual, permitiendo escalabilidad y eficiencia operativa.
+- Probar tempranamente el flujo completo del sistema (recolección, clasificación, despliegue).
+- Mostrar de forma visible e inmediata el valor del sistema al cliente, fortaleciendo la confianza en el desarrollo.
+
+Esta historia de usuario **habilita directamente el valor de negocio** esperado por la plataforma, por eso se considera esencial abordarla primero.
+
+
 ## Código
 
 ```python
