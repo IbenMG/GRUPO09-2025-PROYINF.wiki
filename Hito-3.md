@@ -13,7 +13,7 @@ Esta historia de usuario responde a una necesidad directa del lector final, faci
 
 ---
 
-## 🔧 Descomposición en Tareas
+##  Descomposición en Tareas
 
 ### 1. Diseño de la plantilla web del boletín
 - Crear plantilla HTML responsiva.
