@@ -18,8 +18,7 @@
   - Testear este endpoint ayuda a validar que el sistema maneje correctamente distintas entradas (búsqueda por nombre, por etiquetas, combinaciones, o búsqueda vacía), cubriendo casos funcionales y de borde.
   - Garantiza que los usuarios accedan a información útil y filtrada, mejorando la experiencia y cumpliendo con requerimientos funcionales de la plataforma.
 
-### Por qué estos endpoints son buenas elecciones
-
+### Por qué elegimos estos endpoints 
 - **Cobertura funcional importante:** Ambos endpoints cubren funcionalidades esenciales del sistema: acceso controlado a contenido publicado y búsqueda filtrada de recursos.
 - **Escenarios positivos y negativos claros:** Permiten diseñar pruebas con casos de éxito y manejo de errores, crucial para verificar robustez y calidad.
 - **Representatividad:** Son representativos de distintos tipos de interacciones: consulta detallada (`detalle_pdf`) y búsqueda/listado (`buscar_fuentes`), mostrando diversidad en los tests.
