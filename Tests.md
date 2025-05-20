@@ -32,3 +32,58 @@
 - **Escenarios positivos y negativos claros:** Permiten diseñar pruebas con casos de éxito y manejo de errores, crucial para verificar robustez y calidad.
 - **Representatividad:** Son representativos de distintos tipos de interacciones: consulta detallada (`detalle_pdf`) y búsqueda/listado (`buscar_fuentes`), mostrando diversidad en los tests.
 - **Facilidad para aplicar clases de equivalencia y valores frontera:** Por ejemplo, en el `detalle_pdf`: documento existe o no, publicado o no; en búsqueda: término válido, término vacío, término inexistente.
+
+## Clases de equivalencia y valores frontera para los casos de prueba
+
+---
+
+### 1. Endpoint `detalle_pdf`
+
+#### Clases de equivalencia (CE):
+
+| Clase | Descripción |
+|-------|-------------|
+| CE1 (válida) | ID de PDF válido y PDF publicado (debe mostrarse) |
+| CE2 (inválida) | ID de PDF válido pero PDF **no publicado** (no debe mostrarse) |
+| CE3 (inválida) | ID de PDF **inexistente** (no debe mostrarse) |
+
+#### Valores frontera (VF):
+
+| Valor frontera | Ejemplo |
+|---------------|---------|
+| VF1 | ID mínimo válido (por ejemplo, 1) |
+| VF2 | ID máximo válido (último PDF creado) |
+| VF3 | ID fuera de rango (muy alto, ej: 9999) |
+
+---
+
+### 2. Endpoint `buscar_fuentes`
+
+#### Clases de equivalencia (CE):
+
+| Clase | Descripción |
+|-------|-------------|
+| CE1 (válida) | Consulta con término o etiqueta existente (debe devolver resultados) |
+| CE2 (válida) | Consulta con término o etiqueta **vacía** (debe devolver todos o ninguno, según diseño) |
+| CE3 (inválida) | Consulta con término o etiqueta que no existe (debe devolver lista vacía) |
+
+#### Valores frontera (VF):
+
+| Valor frontera | Ejemplo |
+|---------------|---------|
+| VF1 | Consulta con un solo carácter (ej: "a") |
+| VF2 | Consulta con texto muy largo o especial (ej: cadena de 256 caracteres) |
+| VF3 | Consulta con caracteres no alfanuméricos (ej: `@#$%^`) |
+
+---
+
+### Ejemplo de casos de prueba usando CE y VF
+
+| Caso | Endpoint       | Input                         | CE  | VF  | Resultado esperado              |
+|-------|----------------|-------------------------------|-----|-----|--------------------------------|
+| 1     | `detalle_pdf`  | ID=1 (PDF publicado)           | CE1 | VF1 | HTTP 200, muestra PDF           |
+| 2     | `detalle_pdf`  | ID=9999 (no existe)            | CE3 | VF3 | HTTP 404, no encontrado         |
+| 3     | `detalle_pdf`  | ID válido pero no publicado    | CE2 | N/A | HTTP 404, acceso no permitido   |
+| 4     | `buscar_fuentes` | query="importante"             | CE1 | N/A | HTTP 200, lista con resultados  |
+| 5     | `buscar_fuentes` | query="" (vacío)               | CE2 | N/A | HTTP 200, lista vacía o todos   |
+| 6     | `buscar_fuentes` | query="zzzxyz" (no existe)     | CE3 | N/A | HTTP 200, lista vacía           |
