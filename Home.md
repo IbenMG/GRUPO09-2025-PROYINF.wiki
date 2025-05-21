@@ -20,5 +20,7 @@
 
 - [Pruebas Unitarias](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Pruebas-Unitarias)
 
+- [Tests](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Tests)
+
 
 
