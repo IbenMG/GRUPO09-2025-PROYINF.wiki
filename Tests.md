@@ -1,5 +1,10 @@
 ## Endpoints seleccionados para pruebas unitarias en el Hito 3
 
+
+[Código Test Gestor PDF](https://github.com/IbenMG/GRUPO09-2025-PROYINF/blob/main/entrega_hito_N4/gestor_pdfs/tests.py)
+[Código Test Buscador de fuentes](https://github.com/IbenMG/GRUPO09-2025-PROYINF/blob/main/entrega_hito_N4/buscador_fuentes/tests.py)
+
+
 ### 1. Endpoint: `detalle_pdf`
 
 - **Ruta:** `/gestor_pdfs/detalle_pdf/<pdf_id>/`
