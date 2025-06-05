@@ -15,3 +15,10 @@ Atributos afectados: desplegabilidad, disponibilidad y mantenibilidad.
 El sistema debe protegerse contra accesos no autorizados y ataques.
 Impacto en la arquitectura: exige capas de autenticación/autorización, cifrado, validación de entradas y separación de privilegios.
 Atributos afectados: seguridad, integridad y disponibilidad.
+
+### 1. Usabilidad vs. Seguridad
+- **Conflicto potencial**: Para mejorar la seguridad, las aplicaciones suelen requerir pasos adicionales como autenticación multifactor, validación de entradas y políticas de acceso más estrictas,esto puede hacer que el sistema sea más complicado de usar.
+
+
+### 2. Usabilidad vs. Desplegabilidad
+- **Conflicto potencial**: El diseño para una mejor usabilidad puede hacer que el sistema sea más complejo de implementar de manera eficiente. Además, un diseño muy centrado en la experiencia del usuario puede dificultar la automatización de pruebas o la mantención.
