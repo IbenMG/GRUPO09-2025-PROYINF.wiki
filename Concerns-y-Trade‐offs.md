@@ -1,4 +1,4 @@
-### Concerns
+# Concerns
 
 ## 1. Usabilidad
 
@@ -16,7 +16,7 @@ Atributos afectados: desplegabilidad, disponibilidad y mantenibilidad.
 
 El sistema debe protegerse contra accesos no autorizados y ataques, es decir,  el sistema debe proteger la seguridad tanto del usuario lector como del editor de boletines. Una vez asegurado el sistema se puede confiar en el acceso de boletines y de la información en estos. Esto tiene un alto impacto en la arquitectura: exige capas de autenticación/autorización, cifrado, validación de entradas y separación de privilegios. Atributos afectados: seguridad, integridad y disponibilidad.
 
-### Trade-offs
+# Trade-offs
 
 ## 1. Usabilidad vs. Seguridad
 - **Conflicto potencial**: Para mejorar la seguridad, las aplicaciones suelen requerir pasos adicionales como autenticación multifactor, validación de entradas y políticas de acceso más estrictas,esto puede hacer que el sistema sea más complicado de usar.
