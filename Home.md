@@ -1,7 +1,7 @@
 
 # Wiki Proyecto Grupo 9
 
-
+## Hito 1
 - [Alphas prioritarios](https://github.com/Panconmanjar1314/GRUPO09-2025-PROYINF/wiki/Alphas-prioritarios-y-medidas-concretas-y-operacionales-a-implementar)
 
 - [Autoevaluación SEMAT](https://github.com/Panconmanjar1314/GRUPO09-2025-PROYINF/wiki/Autoevaluación-SEMAT)
@@ -10,6 +10,7 @@
 
 - [Criterios de éxito](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Criterios-de-éxito)
 
+## Hito 2
 - [Iteración HU](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Iteración-HU)
 
 - [Modelo de Dominio Actualizado](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Modelo-de-Dominio-Actualizado)
@@ -18,6 +19,7 @@
 
 - [Historias de usuario](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Historias-de-usuario)
 
+## Hito 3
 - [Proceso descrito por el cliente](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Proceso-descrito-por-el-cliente)
 
 - [Hito 3 - HU04](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Hito-3-‐-HU04)
