@@ -29,5 +29,5 @@
 - [Tests](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Tests)
 
 ## Hito 4
-
+- [Concerns](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Concerns)
 
