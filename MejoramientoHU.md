@@ -1,34 +1,11 @@
 ## Mejoramiento de HU
 
--Corrijan los errores que SonarQube encontró.
-## ✨ Refactor: Reducción de Complejidad Cognitiva en `modificar_fuente`
 
-Durante el análisis con **SonarCloud**, se detectó un problema de alta **complejidad cognitiva** en la función:
+Durante el análisis con **SonarQube**, se detectó un problema de alta **complejidad cognitiva** en la función, La complejidad cognitiva mide qué tan difícil resulta para una persona comprender el flujo de una función. En este caso, el análisis detectó que había demasiados niveles de condicionales (if, for, etc.), una lógica fuertemente entrelazada que dificultaba el mantenimiento, y se superó el umbral permitido por SonarQube. Como solución, se aplicó una refactorización de la función, enfocándose en separar responsabilidades, reducir condicionales anidados y mejorar la legibilidad general del código.
 
-📄 `entrega_hito_N4/buscador_fuentes/services/gestor_fuentes.py`
+Además, Se identificó una mala práctica de seguridad en el código fuente, donde la clave secreta del proyecto (`SECRET_KEY`) estaba escrita directamente en el archivo. Para mitigar este riesgo, se implementó una mejora migrando dicha clave a una **variable de entorno**, evitando así su exposición en el repositorio. Esta gestión segura se realizó utilizando la librería `python-decouple`, que permite acceder a configuraciones externas sin comprometer la seguridad del código. Gracias a este cambio, el proyecto ahora cumple con buenas prácticas de protección de datos sensibles.
 
-> 🧠 *"Refactor this function to reduce its Cognitive Complexity from 18 to the 15 allowed."*
 
----
-
-### 📌 ¿Qué es la complejidad cognitiva?
-
-La complejidad cognitiva mide cuán difícil es para una persona entender el flujo de una función.  
-El análisis encontró:
-
-- ❌ Demasiados niveles de condicionales (`if`, `for`, etc.)
-- ❌ Lógica entrelazada que dificulta el mantenimiento
-- ⚠️ Superó el umbral permitido por SonarCloud (15)
-
----
-
-### ✅ Solución aplicada
-
-La función fue **refactorizada** para:
-
-- Separar responsabilidades
-- Reducir condicionales anidados
-- Mejorar la legibilidad
 
 #### 🛠 Código refactorizado:
 
@@ -69,32 +46,17 @@ def modificar_fuente(nombre, nuevo_nombre=None, nuevo_link=None, nuevas_etiqueta
         )
 
 
--Suban la nueva versión del código.
-
--Re-inspeccionen ese código y guárdenlo también en la carpeta inspections/.
-## 🔐 Issue de Seguridad: Clave secreta de Django expuesta
-
-📄 **Archivo afectado**: `/buscador_fuentes/settings.py`  
-🔐 **Tipo de issue**: `Security`  
-🛑 **Problema**: Clave secreta `SECRET_KEY` escrita directamente en el código
-
----
-
-### 🧾 Descripción
-
-Se detectó la siguiente línea en el archivo de configuración de Django:
-
 ```python
-# ❌ Código inseguro
+# Código inseguro
 SECRET_KEY = 'django-insecure-4(g6tlk%e@o3c6qm^+i8iq*b&7rf0&2dwcv7opr+7=%!yo3$ax'
 
-### ✅ Solución aplicada
+### Solución aplicada
 Se migró la clave secreta a una **variable de entorno**, eliminándola del código fuente.
 
 Para ello se utilizó la librería [`python-decouple`](https://pypi.org/project/python-decouple/), que permite gestionar configuraciones sensibles de forma segura.
 
 ```python
-# ✅ Código corregido en settings.py
+# Código corregido en settings.py
 from decouple import config
 
 SECRET_KEY = config('SECRET_KEY')
