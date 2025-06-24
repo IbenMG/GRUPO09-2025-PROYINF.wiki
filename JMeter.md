@@ -41,3 +41,18 @@ Como parte del Hito 5, se diseñaron tres pruebas de performance con Apache JMet
 📉 **Resultado esperado**: Bajo volumen de errores (menos del 5%), y tiempo promedio de escritura bajo. Si aparecen errores 500 o demoras >1s, se considerarían cuellos de botella en la lógica de guardado.
 
 ---
+### 🔹 Prueba 3: `/pdfs/buscar/` - Carga concurrente sobre búsqueda de documentos PDF
+
+- **Endpoint:** `GET /pdfs/buscar/`
+- **URL completa:** `http://127.0.0.1:8000/pdfs/buscar/`
+- **Usuarios concurrentes:** 150
+- **Duración:** 45 segundos
+- **Ramp-up:** 3 segundos
+- **Objetivo esperado:** mantener un tiempo promedio de respuesta por debajo de 600 ms
+
+📌 **Justificación**: Este endpoint permite realizar búsquedas entre documentos PDF almacenados en el sistema. Dado que podría acceder a estructuras de datos más pesadas o a búsquedas por contenido, es importante verificar su comportamiento bajo presión de múltiples consultas simultáneas.
+
+📉 **Resultado esperado**: 
+- Tasa de éxito mayor al 95% con respuestas 200 OK
+- Picos de hasta 1000 ms aceptables bajo momentos de concurrencia máxima
+- Estabilidad del sistema sin errores 500 ni desconexiones
