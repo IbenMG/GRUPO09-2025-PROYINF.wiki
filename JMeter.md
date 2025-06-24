@@ -21,7 +21,10 @@ Como parte del Hito 5, se diseñaron tres pruebas de performance con Apache JMet
 
 | Imagen | Descripción |
 |--------|-------------|
-|![Jmeter1](https://github.com/user-attachments/assets/f31cf98d-ec65-4606-a476-862ee7d5801b)|fbsdjfbdksbkf|
+|![Jmeter1](https://github.com/user-attachments/assets/f31cf98d-ec65-4606-a476-862ee7d5801b)|### 📊 
+
+La prueba simula 100 usuarios accediendo al endpoint `/fuentes/buscar_fuentes/` durante 30 segundos. Se obtuvo un tiempo promedio de respuesta de **136 ms**, sin errores, con un rendimiento estable de **87.2 peticiones por segundo**. El sistema se comportó correctamente bajo carga moderada.
+|
 |![Jmeter2](https://github.com/user-attachments/assets/f7523161-2823-4f75-ab94-79ea401ec538)|sdjhsjdhsjk|
 
 ---
