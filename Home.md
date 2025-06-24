@@ -40,6 +40,6 @@
 
 - [Mejoramiento de HU](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Mejoramiento-de-HU)
 
-- [Inspección de Código con SonarQube](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Sonarqube)
+- [Inspección de Código con SonarQube](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Inspección-de-Código-con-SonarQube)
 
 
