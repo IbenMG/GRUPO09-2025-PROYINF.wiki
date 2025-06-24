@@ -13,9 +13,13 @@ Como parte del Hito 5, se diseñaron tres pruebas de performance con Apache JMet
 - **Ramp-up:** 1 segundo
 - **Objetivo esperado:** que el tiempo promedio de respuesta se mantenga **por debajo de 500 ms**, incluso bajo doble carga.
 
+
+
 📌 **Justificación**: Esta prueba busca evaluar la escalabilidad horizontal del endpoint más consultado, simulando un escenario de alta demanda, como una búsqueda masiva en hora punta.
 
 📉 **Resultado esperado**: Respuestas 200 OK en al menos el 95% de las muestras. Tiempos elevados (>1000ms) en las últimas muestras podrían indicar necesidad de optimización del backend.
+
+|![Jmeter1](https://github.com/user-attachments/assets/f31cf98d-ec65-4606-a476-862ee7d5801b)|![Jmeter2](https://github.com/user-attachments/assets/f7523161-2823-4f75-ab94-79ea401ec538)|
 
 ---
 
