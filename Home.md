@@ -32,3 +32,5 @@
 - [Concerns y Trade-offs](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Concerns-y-Trade‐offs)
 - [Iteración de HUs](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Iteración-de-HUs)
 
+## Hito 5
+- 
