@@ -21,7 +21,8 @@ Como parte del Hito 5, se diseñaron tres pruebas de performance con Apache JMet
 
 | Imagen | Descripción |
 |--------|-------------|
-|![Jmeter1](https://github.com/user-attachments/assets/f31cf98d-ec65-4606-a476-862ee7d5801b)|![Jmeter2](https://github.com/user-attachments/assets/f7523161-2823-4f75-ab94-79ea401ec538)|
+|![Jmeter1](https://github.com/user-attachments/assets/f31cf98d-ec65-4606-a476-862ee7d5801b)|fbsdjfbdksbkf|
+|![Jmeter2](https://github.com/user-attachments/assets/f7523161-2823-4f75-ab94-79ea401ec538)|sdjhsjdhsjk|
 
 ---
 
