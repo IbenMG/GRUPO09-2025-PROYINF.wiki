@@ -4,13 +4,13 @@ Como parte del Hito 5, se diseñaron tres pruebas de performance con Apache JMet
 
 ---
 
-### 🔹 Prueba 2: `/fuentes/buscar_fuentes/` con carga prolongada
+### 🔹 Prueba 1: `/fuentes/buscar_fuentes/` con carga prolongada
 
 - **Endpoint:** `GET /fuentes/buscar_fuentes/`
 - **URL completa:** `http://127.0.0.1:8000/fuentes/buscar_fuentes/`
-- **Usuarios concurrentes:** 200
+- **Usuarios concurrentes:** 100
 - **Duración:** 60 segundos
-- **Ramp-up:** 5 segundos
+- **Ramp-up:** 1 segundo
 - **Objetivo esperado:** que el tiempo promedio de respuesta se mantenga **por debajo de 500 ms**, incluso bajo doble carga.
 
 📌 **Justificación**: Esta prueba busca evaluar la escalabilidad horizontal del endpoint más consultado, simulando un escenario de alta demanda, como una búsqueda masiva en hora punta.
@@ -19,7 +19,7 @@ Como parte del Hito 5, se diseñaron tres pruebas de performance con Apache JMet
 
 ---
 
-### 🔹 Prueba 3: `/fuentes/agregar_fuentes/` bajo estrés de escritura
+### 🔹 Prueba 2: `/fuentes/agregar_fuentes/` bajo estrés de escritura
 
 - **Endpoint:** `POST /fuentes/agregar_fuentes/`
 - **URL completa:** `http://127.0.0.1:8000/fuentes/agregar_fuentes/`
@@ -34,5 +34,3 @@ Como parte del Hito 5, se diseñaron tres pruebas de performance con Apache JMet
 📉 **Resultado esperado**: Bajo volumen de errores (menos del 5%), y tiempo promedio de escritura bajo. Si aparecen errores 500 o demoras >1s, se considerarían cuellos de botella en la lógica de guardado.
 
 ---
-
-🔚 **Conclusión**: Estas pruebas teóricas complementan la evaluación práctica realizada sobre `/fuentes/buscar_fuentes/` y permiten proyectar el comportamiento del sistema bajo distintos escenarios de carga.
