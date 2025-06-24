@@ -19,6 +19,8 @@ Como parte del Hito 5, se diseñaron tres pruebas de performance con Apache JMet
 
 📉 **Resultado esperado**: Respuestas 200 OK en al menos el 95% de las muestras. Tiempos elevados (>1000ms) en las últimas muestras podrían indicar necesidad de optimización del backend.
 
+| Imagen | Descripción |
+|--------|-------------|
 |![Jmeter1](https://github.com/user-attachments/assets/f31cf98d-ec65-4606-a476-862ee7d5801b)|![Jmeter2](https://github.com/user-attachments/assets/f7523161-2823-4f75-ab94-79ea401ec538)|
 
 ---
