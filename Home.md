@@ -33,4 +33,9 @@
 - [Iteración de HUs](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Iteración-de-HUs)
 
 ## Hito 5
-- 
+- [Pruebas de Carga con Apache JMeter](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/JMeter)
+- [Re-estimar las HU (Historias de Usuario)](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Reestimación-de-Historias-de-Usuario-(HU))
+- [Mejoramiento de HU](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/MejoramientoHU)
+- [Inspección de Código con SonarQube](https://github.com/IbenMG/GRUPO09-2025-PROYINF/wiki/Sonarqube)
+
+
